@@ -103,26 +103,30 @@ moderation under RFC 9945.
 topic is on their agenda.
    Send comments on this document to the
 [`agentproto` chairs](mailto:agentproto-chairs@ietf.org).
-5. **False positives.** Some flagged messages will turn out to have no AI
-involvement, and the chairs will correct those errors on-list.
-   We accept that error rate because consensus needs discussion that humans
-can read, and because RFC 2418 §3.3 notes that message volume is not by
-itself an indicator of consensus.
+5. **Corrections.** If the chairs flag a message in error, they will
+   correct the mistake on-list.
 
-## 5. What "AI slop" means
+## 5. What "slop" means
 
-Text that moves work from the sender to every reader.
-Common markers:
+The [IETF Moderator Team's procedures][procedures] describe
+[slop] as a large amount of text with no technical substance.
+For example, a reply might spend hundreds of words saying only "I agree."
 
-- Length, headings, or bullets out of proportion to the point.
-- Empty praise of the message being answered.
-- A guess at what an ambiguous message meant, in place of a request for
-clarification.
-- Drift toward agreement with whoever spoke last, or more hedging than you
-intend.
-- Wrong details, including citations that do not say what is claimed.
-- A style that does not match your other posts.
-- Near-identical replies across a thread, or a reply to every message in it.
+Judge a post by what it contributes to the discussion.
+A detailed protocol analysis may need space to explain a failure case.
+Using AI to write, edit or translate a message does not by itself make
+the message disruptive.
+Repeated accusations of AI use can themselves disrupt discussion.
+Address the technical point.
+
+Even short replies can [hinder the group's work][repetition] when they
+repeat the same point and drown out other voices.
+Before replying again, ask what new evidence, question or proposal you
+can add.
+
+[procedures]: https://github.com/ietf-moderators/procedures
+[slop]: https://github.com/ietf-moderators/procedures/blob/main/procedures.md#handling-slop
+[repetition]: https://github.com/ietf-moderators/procedures/blob/main/procedures.md#handling-behavior-that-hinders-the-work-of-the-group
 
 ## 6. Simplified Technical English (recommended)
 
